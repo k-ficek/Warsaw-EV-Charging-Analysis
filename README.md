@@ -22,3 +22,10 @@ Gotowy model danych z SQL Server został załadowany do Power BI, gdzie posłuż
 - **Analizę geograficzną i rynkową:** Dystrybucja przychodów z podziałem na konkretne dzielnice (wykres słupkowy) oraz udział poszczególnych operatorów w rynku (wykres pierścieniowy).
 - **Dynamiczne filtrowanie:** Przejrzysty panel boczny pozwalający na błyskawiczne przekalkulowanie całego widoku pod kątem wybranego modelu samochodu.
 
+  <img width="1319" height="732" alt="image" src="https://github.com/user-attachments/assets/e65b1a79-0a9e-4496-9d0c-6678c8a09ca0" />
+
+  Przykładowe dane Tesla Model Y
+  <img width="1356" height="734" alt="image" src="https://github.com/user-attachments/assets/86f6a56f-75e0-4b06-8958-17690a5f799d" />
+
+
+
